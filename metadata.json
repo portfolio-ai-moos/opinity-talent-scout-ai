@@ -1,0 +1,5 @@
+{
+  "name": "Opinity Talent Scout AI",
+  "description": "A recruitment intelligence assistant that analyzes candidate data to provide insights, scores, and outreach drafts based on Opinity's engineer-first culture.",
+  "requestFramePermissions": []
+}
